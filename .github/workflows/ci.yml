@@ -61,7 +61,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [windows-latest, macos-14]
+        os: [windows-latest, macos-15]
     steps:
       - name: Checkout
         uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
@@ -126,7 +126,7 @@ jobs:
 
   native-macos:
     name: Native macOS tests
-    runs-on: macos-14
+    runs-on: macos-15
     timeout-minutes: 20
 
     steps:
