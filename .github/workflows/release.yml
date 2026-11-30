@@ -129,7 +129,7 @@ jobs:
   quality-gate:
     name: Release quality gate
     needs: validate
-    runs-on: macos-14
+    runs-on: macos-15
     timeout-minutes: 25
 
     steps:
@@ -200,7 +200,7 @@ jobs:
             args: ""
             asset_name_pattern: "Spider_[version]_windows-x64_[bundle][ext]"
           - name: macos-apple-silicon
-            os: macos-14
+            os: macos-15
             rust_targets: aarch64-apple-darwin
             args: "--target aarch64-apple-darwin"
             asset_name_pattern: "Spider_[version]_macos-apple-silicon-arm64_[bundle][ext]"
