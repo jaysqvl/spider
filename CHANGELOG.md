@@ -1,5 +1,30 @@
 # Changelog
 
+## [0.2.1](https://github.com/jaysqvl/spider/compare/v0.2.0...v0.2.1) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** patch expansion and ID tooling with bounded safety controls ([#8](https://github.com/jaysqvl/spider/issues/8)) ([249f404](https://github.com/jaysqvl/spider/commit/249f404d5b407dbcf234c60d10e80cf662cbfce3))
+* **deps:** patch Rustls record-boundary validation ([#12](https://github.com/jaysqvl/spider/issues/12)) ([8c1da89](https://github.com/jaysqvl/spider/commit/8c1da893babdf4c54cb5d8c6a93d490a3d61ee08))
+* **deps:** qualify patched Vite and Vitest toolchain together ([#15](https://github.com/jaysqvl/spider/issues/15)) ([f71180c](https://github.com/jaysqvl/spider/commit/f71180cf0c3038fe455a4bec45245a86ffd74d8c))
+* **deps:** repair audit graph and cover dependency boundaries ([#11](https://github.com/jaysqvl/spider/issues/11)) ([63a45ca](https://github.com/jaysqvl/spider/commit/63a45ca840f5c0d6a45e03a593527191aa427a32))
+* **deps:** restore the frontend audit and patch rustls ([#17](https://github.com/jaysqvl/spider/issues/17)) ([4c7153d](https://github.com/jaysqvl/spider/commit/4c7153daf2a019f0668576202db80f0da141672b))
+* **release:** resolve draft by release id ([fda1a21](https://github.com/jaysqvl/spider/commit/fda1a210eb7a028ead7f8bd2e5d46eba95a76dbe))
+* **release:** use supported intel macos runner ([6bab4b3](https://github.com/jaysqvl/spider/commit/6bab4b3bf91e718c4a73b2ae5e37951c8e07a7fe))
+* upgrade Tauri and its native dependency stack ([#18](https://github.com/jaysqvl/spider/issues/18)) ([2efa494](https://github.com/jaysqvl/spider/commit/2efa494bb4d4ba23413978b44c608809ddd6127a))
+
+
+### Documentation
+
+* showcase Spider gameplay and desktop features ([a4750cc](https://github.com/jaysqvl/spider/commit/a4750cc2b15c1bcd22cc96fa5e851d73cc7f21b4))
+
+
+### Build System
+
+* **deps:** bump @vitest/mocker and vitest ([#6](https://github.com/jaysqvl/spider/issues/6)) ([3512fab](https://github.com/jaysqvl/spider/commit/3512fab2ee92f55495ac70a0f48953cd22e14bb6))
+* **deps:** refresh blocked npm security updates on current main ([#7](https://github.com/jaysqvl/spider/issues/7)) ([4b03979](https://github.com/jaysqvl/spider/commit/4b039795968865734853552269271f3083861173))
+
 ## [0.2.0](https://github.com/jaysqvl/spider/compare/v0.1.6...v0.2.0) (2026-08-13)
 
 
